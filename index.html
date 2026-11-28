@@ -38,7 +38,7 @@
 
 
   <!-- Theme CSS -->
-  <link id="theme-style" rel="stylesheet" href="/assets/css/main.css?v=3cee008b">
+  <link id="theme-style" rel="stylesheet" href="/assets/css/main.css?v=44c02a14">
   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
   <!--[if lt IE 9]>
       <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
@@ -47,12 +47,30 @@
 </head>
 
 <body>
-  <a href="/Michael_Vasyliev_CV_RU.pdf" download class="print-button cv-button d-print-none">
-    <i class="fas fa-file-pdf"></i>Скачать резюме
-  </a>
 
 
   <div class="wrapper">
+    
+<header class="top-hero" id="top">
+  <img class="top-avatar" src="/assets/images/profile.jpg" alt="Михаил Васильев">
+  <div class="top-text">
+    <h1 class="hero-name">Михаил Васильев</h1>
+    <div class="hero-title">Руководитель экспортных продаж и работы с ключевыми клиентами</div>
+    <div class="hero-region">ЕС · Украина · Центральная Азия (Казахстан, Узбекистан)</div>
+    <ul class="hero-facts">
+      <li><strong>€3,9 млн</strong><span>годовой объём продаж в пиковый период</span></li>
+      <li><strong>до 20</strong><span>ключевых покупателей одновременно</span></li>
+      <li><strong>3 новых рынка</strong><span>Казахстан, Узбекистан, Азербайджан</span></li>
+      
+    </ul>
+    <div class="hero-buttons">
+      <a class="btn-main" href="/Michael_Vasyliev_CV_RU.pdf" download><i class="fas fa-file-pdf"></i> Скачать резюме (PDF)</a>
+      <a class="btn-alt" href="https://wa.me/37127502495" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Написать в WhatsApp</a>
+    </div>
+    <nav class="quick-nav"><a href="#achievements">Достижения</a> <span class="sep">·</span> <a href="#expertise">Отрасли и технологии</a> <span class="sep">·</span> <a href="#experience">Опыт</a> <span class="sep">·</span> <a href="#skills">Компетенции</a></nav>
+  </div>
+</header>
+
     
 <div class="sidebar-wrapper">
 <div class="sidebar-sticky">
@@ -227,7 +245,7 @@
 
 
 
-<section class="section summary-section achievements-section">
+<section id="achievements" class="section summary-section achievements-section">
   <h2 class="section-title">
     <span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-trophy fa-stack-1x fa-inverse"></i></span>
     Ключевые достижения
@@ -248,7 +266,7 @@
 
 
 
-<section class="section expertise-section">
+<section id="expertise" class="section expertise-section">
   <h2 class="section-title">
     <span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-flask fa-stack-1x fa-inverse"></i></span>
     Отраслевая экспертиза
@@ -569,7 +587,7 @@
 
 
 
-<section class="section experiences-section">
+<section id="experience" class="section experiences-section">
   <h2 class="section-title">
     <span class="fa-stack fa-xs">
       <i class="fas fa-circle fa-stack-2x"></i>
@@ -712,7 +730,7 @@
 
 
  
-<section class="skills-section section">
+<section id="skills" class="skills-section section">
   <h2 class="section-title">
     <span class="fa-stack fa-xs"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-wrench fa-stack-1x fa-inverse"></i></span>
     Ключевые компетенции
@@ -871,6 +889,7 @@
     </div>
   </div>
 
+  <a class="to-top" href="#top" title="Наверх" aria-label="Наверх"><i class="fas fa-arrow-up"></i></a>
   <footer class="footer">
     <div class="text-center">
         <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can check out other license options via our website: themes.3rdwavemedia.com */-->
@@ -885,6 +904,9 @@
   <script>(function () { var s = document.querySelector(".sidebar-sticky"); if (!s) { return; }
     function fit() { s.style.top = Math.min(0, window.innerHeight - s.offsetHeight) + "px"; }
     window.addEventListener("resize", fit); window.addEventListener("load", fit); fit(); })();</script>
+  <script>(function () { var b = document.querySelector(".to-top"); if (!b) { return; }
+    function f() { b.classList.toggle("is-visible", window.scrollY > 600); }
+    window.addEventListener("scroll", f, { passive: true }); f(); })();</script>
 </body>
 
 </html>
